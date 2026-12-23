@@ -1,5 +1,16 @@
 # Nexora Infra : infrastructure Linux d'une PME fictive
 
+[![Linux](https://img.shields.io/badge/Linux-Debian%2013-A81D33?logo=debian&logoColor=white)](https://www.debian.org/)
+[![Client](https://img.shields.io/badge/Client-Windows%2010-0078D6?logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![Virtualisation](https://img.shields.io/badge/Virtualisation-VMware-607078?logo=vmware&logoColor=white)](https://www.vmware.com/)
+[![DNS](https://img.shields.io/badge/DNS-Bind9-005A9C)](https://www.isc.org/bind/)
+[![DHCP](https://img.shields.io/badge/DHCP-Kea-005A9C)](https://www.isc.org/kea/)
+[![Web](https://img.shields.io/badge/Web-Nginx-009639?logo=nginx&logoColor=white)](https://nginx.org/)
+[![Partage](https://img.shields.io/badge/Partage-NFS%20%7C%20Samba-4479A1)](https://www.samba.org/)
+[![Application](https://img.shields.io/badge/Application-Python%20%7C%20Flask-3776AB?logo=python&logoColor=white)](https://flask.palletsprojects.com/)
+[![Administration](https://img.shields.io/badge/Administration-Linux%20Manager-6A5ACD)](https://github.com/hdmanoach/linux-manager)
+![Type de projet](https://img.shields.io/badge/Type-Laboratoire%20infrastructure-8A2BE2)
+
 > **Projet en cours** : les phases 0 à 7 sont réalisées et documentées. Ce README est mis à jour au fil de l'avancement.
 > Dernière mise à jour : novembre 2026.
 
