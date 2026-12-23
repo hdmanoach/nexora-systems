@@ -12,7 +12,20 @@
 ![Type de projet](https://img.shields.io/badge/Type-Laboratoire%20infrastructure-8A2BE2)
 
 > **Projet en cours** : les phases 0 à 7 sont réalisées et documentées. Ce README est mis à jour au fil de l'avancement.
-> Dernière mise à jour : novembre 2026.
+> Dernière mise à jour : décembre 2026.
+
+## Résumé recruteur
+
+**Laboratoire end-to-end d'administration systèmes, réseaux et stockage** réalisé sur Debian 13 dans une infrastructure virtualisée VMware, représentant le système d'information d'une PME hybride Windows/Linux.
+
+Ce projet démontre ma capacité à :
+
+- concevoir et exploiter des services d'infrastructure : **DNS Bind9, DHCP Kea, routage/NAT, Nginx, GLPI, FTPS et HTTPS** ;
+- administrer le système et les droits : **utilisateurs, groupes, sudo limité, LVM, ACL, setgid et journal d'audit** ;
+- sécuriser et documenter une installation, puis **diagnostiquer les incidents réels rencontrés** ;
+- livrer des procédures reproductibles avec commandes, captures, tests de validation et analyses comparatives.
+
+**Commencer par :** [Architecture](#architecture) · [Avancement](#avancement) · [Linux Manager](https://github.com/hdmanoach/linux-manager) · [Phase 7 — Dossier de projet](phase07_projet.pdf)
 
 Reconstruction pas à pas du système d'information de **Nexora Systems**, une PME fictive, sous **Debian 13** avec un **parc hybride Windows / Linux**. Chaque phase est réalisée sur des machines virtuelles VMware, puis documentée comme un mémoire technique (étapes, commandes, captures, tests, problèmes rencontrés), pour que n'importe qui puisse la reproduire.
 
